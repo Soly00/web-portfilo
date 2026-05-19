@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+# Proxy API routes to Netlify Serverless Functions natively
+[[redirects]]
+  from = "/api/chat"
+  to = "/.netlify/functions/chat"
+  status = 200
+
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# Fix single-page app (SPA) routing 404s when users refresh specific tabs on Netlify
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: K-Matrix AI Portal",
+  "description": "An interactive digital experience showcasing KHADMETAK\u0027s elite operations with a futuristic, holographic 3D AI robot assistant featuring scroll interactions, mouse-guided lighting, and a Gemini-powered cognitive core.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
